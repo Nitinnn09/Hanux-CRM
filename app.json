@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Hanux CRM",
-    "slug": "hanux-crm",
+    "slug": "skillsup",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/user1.png",
@@ -45,6 +45,7 @@
       "eas": {
         "projectId": "96664551-a16e-48ef-8100-d544078be3c9"
       }
-    }
+    },
+    "owner": "nitinkumar09"
   }
 }
